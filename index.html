@@ -1,0 +1,581 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Mạnh — bản vui nhộn</title>
+<meta name="description" content="Nguyễn Đức Mạnh, Trưởng phòng Ecom. Dựng kênh từ số 0, kéo kênh lớn lên, dọn vận hành gọn gàng. Bản vui nhộn có chibi.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Be+Vietnam+Pro:ital,wght@0,400;0,500;0,600;0,700;0,800;0,900;1,500&display=swap" rel="stylesheet">
+<script>document.documentElement.className += " js";</script>
+<link rel="stylesheet" href="css/site.css">
+</head>
+<body>
+
+<canvas class="confetti" id="confetti" aria-hidden="true"></canvas>
+
+<!-- ============ NAV ============ -->
+<header class="nav" id="nav">
+  <a class="nav__mark" href="#top" aria-label="Nguyễn Đức Mạnh">mạnh<i>.</i></a>
+  <nav class="nav__links" aria-label="Mục lục">
+    <a href="#use"    data-vi="Cách xài"    data-en="How to use">Cách xài</a>
+    <a href="#skills" data-vi="Đồ nghề"     data-en="Toolbox">Đồ nghề</a>
+    <a href="#lab"    data-vi="Vibe code"   data-en="Vibe code">Vibe code</a>
+    <a href="#work"   data-vi="Hành trình"  data-en="Journey">Hành trình</a>
+    <a href="#ask"    data-vi="Hỏi nhanh"   data-en="Ask me">Hỏi nhanh</a>
+  </nav>
+  <div class="nav__right">
+    <div class="langswitch" role="group" aria-label="Ngôn ngữ / Language">
+      <button type="button" data-lang="vi" class="is-active" aria-pressed="true">VI</button>
+      <button type="button" data-lang="en" aria-pressed="false">EN</button>
+    </div>
+    <a class="btn btn--sm btn--yellow" href="#contact" data-vi="Liên hệ" data-en="Contact">Liên hệ</a>
+  </div>
+</header>
+
+<main id="top">
+
+<!-- ============ HERO ============ -->
+<section class="hero sec sec--red" id="hero" data-guide="hero">
+  <div class="wrap hero__grid">
+    <div class="hero__text">
+      <p class="hello rv" data-vi="Xin chào, mình là" data-en="Hi, I'm">Xin chào, mình là</p>
+      <h1 class="hero__name">
+        <span class="word rv" data-d="1">Nguyễn</span>
+        <span class="word rv" data-d="2">Đức</span>
+        <span class="word rv" data-d="3">Mạnh</span>
+      </h1>
+      <p class="sticker sticker--role rv" data-d="4" data-vi="Vận hành Ecom" data-en="E-commerce Operations">Vận hành Ecom</p>
+      <p class="hero__lead rv" data-d="5"
+         data-vi="Mình dựng kênh bán hàng từ số 0, quản lý team Ecom, và dọn vận hành lộn xộn thành quy trình gọn gàng. Shopee, TikTok Shop, website: cân hết."
+         data-en="I build sales channels from zero, lead the e-commerce team, and tidy messy operations into clean process. Shopee, TikTok Shop, website: all covered.">Mình dựng kênh bán hàng từ số 0, quản lý team Ecom, và dọn vận hành lộn xộn thành quy trình gọn gàng. Shopee, TikTok Shop, website: cân hết.</p>
+      <div class="hero__cta rv" data-d="6">
+        <a class="btn btn--ink" href="#contact" data-wow data-vi="Rủ Mạnh làm việc" data-en="Work with Manh">Rủ Mạnh làm việc</a>
+        <a class="btn btn--cream" href="#use" data-wow data-vi="Xem Mạnh làm được gì" data-en="See what I can do">Xem Mạnh làm được gì</a>
+      </div>
+    </div>
+
+    <div class="stage rv" data-d="2">
+      <div class="stage__scene">
+      <div class="stage__disc" aria-hidden="true"></div>
+      <svg class="stage__star stage__star--a" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 4l11 31 33 2-26 20 9 32-27-19-27 19 9-32L6 37l33-2z"/></svg>
+      <svg class="stage__star stage__star--b" viewBox="0 0 100 100" aria-hidden="true"><path d="M50 0c4 30 20 46 50 50-30 4-46 20-50 50-4-30-20-46-50-50 30-4 46-20 50-50z"/></svg>
+
+      <button class="stage__hero" id="heroChibi" type="button" aria-label="Chibi Mạnh">
+        <span data-chibi data-cls="track" data-outfit="shirt" data-pose="--ra:-150deg;--la:16deg;"></span>
+      </button>
+
+      <figure class="polaroid drag" id="polaroid">
+        <img id="polaroidImg" src="img/hero.webp" alt="Ảnh thật của Nguyễn Đức Mạnh" draggable="false">
+        <figcaption id="polaroidCap">Hình ảnh của Mạnh · Đi làm</figcaption>
+      </figure>
+      <p class="stage__hint" data-vi="kéo thử tấm ảnh" data-en="drag the photo">kéo thử tấm ảnh</p>
+      </div>
+
+      <div class="outfits" role="group" aria-label="Đổi đồ cho Mạnh">
+        <span class="outfits__label" data-vi="Đổi đồ cho Mạnh" data-en="Dress Manh up">Đổi đồ cho Mạnh</span>
+        <button type="button" class="chip is-on" data-outfit="shirt" aria-pressed="true"  data-vi="Đi làm"     data-en="Work">Đi làm</button>
+        <button type="button" class="chip"       data-outfit="tee"   aria-pressed="false" data-vi="Đi chơi"    data-en="Day off">Đi chơi</button>
+        <button type="button" class="chip"       data-outfit="denim" aria-pressed="false" data-vi="Hội An"     data-en="Hoi An">Hội An</button>
+        <button type="button" class="chip"       data-outfit="grad"  aria-pressed="false" data-vi="Tốt nghiệp" data-en="Graduation">Tốt nghiệp</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MARQUEE ============ -->
+<div class="marquee" aria-hidden="true">
+  <div class="marquee__track">
+    <span>Shopee</span><b>✦</b><span>TikTok Shop</span><b>✦</b><span>Website</span><b>✦</b><span>Livestream</span><b>✦</b><span>KOC</span><b>✦</b><span>SQL</span><b>✦</b><span>Python</span><b>✦</b><span>Tableau</span><b>✦</b><span>SOP</span><b>✦</b><span>Vibe code</span><b>✦</b><span>API</span><b>✦</b><span>Ads</span><b>✦</b>
+    <span>Shopee</span><b>✦</b><span>TikTok Shop</span><b>✦</b><span>Website</span><b>✦</b><span>Livestream</span><b>✦</b><span>KOC</span><b>✦</b><span>SQL</span><b>✦</b><span>Python</span><b>✦</b><span>Tableau</span><b>✦</b><span>SOP</span><b>✦</b><span>Vibe code</span><b>✦</b><span>API</span><b>✦</b><span>Ads</span><b>✦</b>
+  </div>
+</div>
+
+<!-- ============ STATS ============ -->
+<section class="sec sec--ink" id="stats" data-guide="stats">
+  <div class="wrap">
+    <p class="eyebrow rv" data-vi="Vài con số biết nói" data-en="Numbers that talk">Vài con số biết nói</p>
+    <div class="stats">
+      <div class="stat stat--red rv pop">
+        <div class="stat__num"><span class="count" data-to="20">20</span>×</div>
+        <p data-vi="Doanh thu kênh tại Ladophar" data-en="Channel revenue at Ladophar">Doanh thu kênh tại Ladophar</p>
+      </div>
+      <div class="stat stat--yellow rv pop" data-d="1">
+        <div class="stat__num">+<span class="count" data-to="50">50</span>%</div>
+        <p data-vi="Tăng trưởng tại Global Connect VN" data-en="Growth at Global Connect VN">Tăng trưởng tại Global Connect VN</p>
+      </div>
+      <div class="stat stat--pink rv pop" data-d="2">
+        <div class="stat__num"><span class="count" data-to="1.3" data-dec="1">1.3</span>M</div>
+        <p data-vi="Lượt xem một video tạo trend" data-en="Views on one trend-setting video">Lượt xem một video tạo trend</p>
+      </div>
+      <div class="stat stat--green rv pop" data-d="3">
+        <div class="stat__num"><span class="count" data-to="5">5</span><small data-vi="năm" data-en="yrs">năm</small></div>
+        <p data-vi="Trong ngành ecom, từ 2021" data-en="In e-commerce, since 2021">Trong ngành ecom, từ 2021</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ HOW TO USE ============ -->
+<section class="sec sec--cream" id="use" data-guide="use">
+  <div class="wrap">
+    <p class="eyebrow rv" data-vi="Cách xài Mạnh" data-en="How to use Manh">Cách xài Mạnh</p>
+    <h2 class="h2 rv" data-d="1" data-vi="Năm chế độ. Bật cái bạn cần." data-en="Five modes. Switch on what you need.">Năm chế độ. Bật cái bạn cần.</h2>
+
+    <div class="modes">
+      <article class="mode mode--blue rv" style="--i:0">
+        <div class="mode__body">
+          <p class="mode__no">01</p>
+          <h3 data-vi="Dựng kênh từ số 0" data-en="Build from zero">Dựng kênh từ số 0</h3>
+          <p class="mode__desc" data-vi="Bạn có sản phẩm nhưng chưa có kênh. Mình mở shop, dựng ngành hàng, làm ảnh và mô tả, rồi kéo đơn đầu tiên về." data-en="You have the product but no channel. I open the shop, build the catalogue, make the images and copy, and bring in the first orders.">Bạn có sản phẩm nhưng chưa có kênh. Mình mở shop, dựng ngành hàng, làm ảnh và mô tả, rồi kéo đơn đầu tiên về.</p>
+          <ul>
+            <li data-vi="Setup shop Shopee, TikTok Shop, website" data-en="Set up Shopee, TikTok Shop, website">Setup shop Shopee, TikTok Shop, website</li>
+            <li data-vi="Cấu trúc ngành hàng và danh mục SKU" data-en="Category structure and SKU catalogue">Cấu trúc ngành hàng và danh mục SKU</li>
+            <li data-vi="Hình ảnh, mô tả, brand guidelines" data-en="Imagery, listing copy, brand guidelines">Hình ảnh, mô tả, brand guidelines</li>
+          </ul>
+          <p class="mode__proof" data-vi="Đã làm: trợ giảng các buổi học tại trường và chương trình của TikTok Shop tại TP. Hồ Chí Minh. Mở shop cho nhiều doanh nghiệp." data-en="Done: teaching assistant for university classes and TikTok Shop programmes in Ho Chi Minh City. Opened shops for many businesses.">Đã làm: trợ giảng các buổi học tại trường và chương trình của TikTok Shop tại TP. Hồ Chí Minh. Mở shop cho nhiều doanh nghiệp.</p>
+        </div>
+        <span class="mode__art" data-chibi data-outfit="shirt" data-prop="box" data-mood="grin" data-pose="--ra:-58deg;--la:20deg;"></span>
+      </article>
+
+      <article class="mode mode--pink rv" style="--i:1">
+        <div class="mode__body">
+          <p class="mode__no">02</p>
+          <h3 data-vi="Tối ưu và scale" data-en="Optimise and scale">Tối ưu và scale</h3>
+          <p class="mode__desc" data-vi="Kênh đang chạy nhưng không lớn nổi. Mình tìm chỗ rò, sửa phễu, rồi dồn ngân sách vào đúng chỗ đang sinh tiền." data-en="The channel runs but will not grow. I find the leaks, fix the funnel, then put the budget where it actually returns.">Kênh đang chạy nhưng không lớn nổi. Mình tìm chỗ rò, sửa phễu, rồi dồn ngân sách vào đúng chỗ đang sinh tiền.</p>
+          <ul>
+            <li data-vi="Phân tích hiệu suất, tìm điểm nghẽn" data-en="Performance analysis, bottleneck hunting">Phân tích hiệu suất, tìm điểm nghẽn</li>
+            <li data-vi="Shopee Ads, TikTok Ads, flash sale, voucher" data-en="Shopee Ads, TikTok Ads, flash sales, vouchers">Shopee Ads, TikTok Ads, flash sale, voucher</li>
+            <li data-vi="Livestream và hợp tác KOC, affiliate" data-en="Livestreams, KOC and affiliate partnerships">Livestream và hợp tác KOC, affiliate</li>
+          </ul>
+          <p class="mode__proof" data-vi="Đã làm: Ladophar tăng doanh thu kênh gấp 20 lần. Global Connect VN tăng trưởng 50%, kèm tối ưu lợi nhuận." data-en="Done: 20× channel revenue at Ladophar. 50% growth at Global Connect VN, with better margins.">Đã làm: Ladophar tăng doanh thu kênh gấp 20 lần. Global Connect VN tăng trưởng 50%, kèm tối ưu lợi nhuận.</p>
+        </div>
+        <span class="mode__art" data-chibi data-outfit="tee" data-prop="megaphone" data-mood="wow" data-pose="--ra:-72deg;--la:24deg;"></span>
+      </article>
+
+      <article class="mode mode--yellow rv" style="--i:2">
+        <div class="mode__body">
+          <p class="mode__no">03</p>
+          <h3 data-vi="Vận hành và quy trình" data-en="Operate and systemise">Vận hành và quy trình</h3>
+          <p class="mode__desc" data-vi="Đơn nhiều, người ít, sàn lỗi liên tục. Mình viết quy trình để việc tự chạy, người mới vào là làm được ngay." data-en="Lots of orders, a small team, constant platform errors. I write the process so work runs itself and a new hire can start on day one.">Đơn nhiều, người ít, sàn lỗi liên tục. Mình viết quy trình để việc tự chạy, người mới vào là làm được ngay.</p>
+          <ul>
+            <li data-vi="Tồn kho, đơn hàng, xử lý lỗi hệ thống" data-en="Inventory, orders, system error handling">Tồn kho, đơn hàng, xử lý lỗi hệ thống</li>
+            <li data-vi="SOP vận hành và kịch bản chăm sóc khách" data-en="Operating SOPs and customer-service scripts">SOP vận hành và kịch bản chăm sóc khách</li>
+            <li data-vi="Báo cáo tuần, tháng, quý; dẫn team 4–5 người" data-en="Weekly, monthly, quarterly reports; leading a team of 4–5">Báo cáo tuần, tháng, quý; dẫn team 4–5 người</li>
+          </ul>
+          <p class="mode__proof" data-vi="Đã làm: viết toàn bộ quy trình vận hành sàn và kịch bản phản hồi khách cho team ecom. Ngoài ra mình còn vibe code các phần mềm hỗ trợ team làm việc." data-en="Done: wrote the full marketplace operating process and customer-response playbook for the e-commerce team. I also vibe-code software that helps the team work.">Đã làm: viết toàn bộ quy trình vận hành sàn và kịch bản phản hồi khách cho team ecom. Ngoài ra mình còn vibe code các phần mềm hỗ trợ team làm việc.</p>
+        </div>
+        <span class="mode__art" data-chibi data-outfit="denim" data-prop="clipboard" data-mood="smile" data-pose="--ra:-52deg;--la:18deg;"></span>
+      </article>
+
+      <article class="mode mode--green rv" style="--i:3">
+        <div class="mode__body">
+          <p class="mode__no">04</p>
+          <h3 data-vi="Dữ liệu và nội dung" data-en="Data and content">Dữ liệu và nội dung</h3>
+          <p class="mode__desc" data-vi="Ngoài vận hành sàn, mình còn làm được Data Analyst (DA) hoặc Social Media." data-en="Beyond marketplace operations, I can also work as a data analyst (DA) or run social media.">Ngoài vận hành sàn, mình còn làm được Data Analyst (DA) hoặc Social Media.</p>
+          <ul>
+            <li data-vi="SQL (HackerRank Advanced), Python, Tableau" data-en="SQL (HackerRank Advanced), Python, Tableau">SQL (HackerRank Advanced), Python, Tableau</li>
+            <li data-vi="Phân tích thị trường và viết báo cáo" data-en="Market analysis and written reports">Phân tích thị trường và viết báo cáo</li>
+            <li data-vi="Thiết kế, dựng video, kịch bản TikTok" data-en="Design, video editing, TikTok scripts">Thiết kế, dựng video, kịch bản TikTok</li>
+          </ul>
+          <p class="mode__proof" data-vi="Đã làm: một video TikTok tạo trend 1.3 triệu lượt xem. Báo cáo thị trường giáo dục Đà Nẵng bằng SQL, Python và Tableau." data-en="Done: a TikTok video that set a trend at 1.3M views. A Da Nang education-market report in SQL, Python and Tableau.">Đã làm: một video TikTok tạo trend 1.3 triệu lượt xem. Báo cáo thị trường giáo dục Đà Nẵng bằng SQL, Python và Tableau.</p>
+        </div>
+        <span class="mode__art" data-chibi data-outfit="shirt" data-prop="laptop" data-mood="smile" data-pose="--ra:-56deg;--la:20deg;"></span>
+      </article>
+      <article class="mode mode--ink rv" style="--i:4">
+        <div class="mode__body">
+          <p class="mode__no">05</p>
+          <h3 data-vi="Tự làm tool" data-en="Build my own tools">Tự làm tool</h3>
+          <p class="mode__desc" data-vi="Việc gì lặp lại mỗi ngày, mình vibe code một công cụ để nó tự chạy. Team bớt làm tay, sếp có số liệu đúng giờ." data-en="Anything the team repeats every day, I vibe-code a tool so it runs itself. Less manual work for the team, numbers on time for the boss.">Việc gì lặp lại mỗi ngày, mình vibe code một công cụ để nó tự chạy. Team bớt làm tay, sếp có số liệu đúng giờ.</p>
+          <ul>
+            <li data-vi="Kết nối API Shopee, tự kéo đơn" data-en="Shopee API connections, automatic order pulls">Kết nối API Shopee, tự kéo đơn</li>
+            <li data-vi="Dashboard doanh thu, lãi lỗ tự cập nhật" data-en="Self-updating revenue and P&amp;L dashboards">Dashboard doanh thu, lãi lỗ tự cập nhật</li>
+            <li data-vi="Gộp nhiều web, file rời thành một hệ thống" data-en="Merging scattered sites and files into one system">Gộp nhiều web, file rời thành một hệ thống</li>
+          </ul>
+          <a class="mode__proof mode__link" href="#lab" data-vi="Đã làm: báo cáo Shopee tự chạy cho Ladophar, hệ thống SIM một cửa cho Global Connect VN. Xem chi tiết ↓" data-en="Done: a self-running Shopee report for Ladophar and a one-stop SIM system for Global Connect VN. See details ↓">Đã làm: báo cáo Shopee tự chạy cho Ladophar, hệ thống SIM một cửa cho Global Connect VN. Xem chi tiết ↓</a>
+        </div>
+        <span class="mode__art" data-chibi data-outfit="tee" data-prop="laptop" data-mood="grin" data-pose="--ra:-56deg;--la:20deg;"></span>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ TOOLBOX ============ -->
+<section class="sec sec--blue" id="skills" data-guide="skills">
+  <div class="wrap">
+    <p class="eyebrow rv" data-vi="Hộp đồ nghề" data-en="The toolbox">Hộp đồ nghề</p>
+    <h2 class="h2 rv" data-d="1" data-vi="Tự làm được, khỏi thuê ngoài." data-en="Done in-house, no outsourcing.">Tự làm được, khỏi thuê ngoài.</h2>
+
+    <div class="tools">
+      <div class="tool rv pop">
+        <h3 data-vi="Vận hành sàn" data-en="Marketplace ops">Vận hành sàn</h3>
+        <ul class="tags"><li>Shopee Seller Center</li><li>TikTok Shop Seller</li><li data-vi="Tồn kho" data-en="Inventory">Tồn kho</li><li data-vi="Đơn và khiếu nại" data-en="Orders and disputes">Đơn và khiếu nại</li><li>Shopee Mall</li></ul>
+      </div>
+      <div class="tool rv pop" data-d="1">
+        <h3 data-vi="Tăng trưởng" data-en="Growth">Tăng trưởng</h3>
+        <ul class="tags"><li>Shopee Ads</li><li>TikTok Ads</li><li>Livestream</li><li>KOC / affiliate</li><li data-vi="Marketing đa kênh" data-en="Omnichannel marketing">Marketing đa kênh</li></ul>
+      </div>
+      <div class="tool rv pop" data-d="2">
+        <h3 data-vi="Dữ liệu" data-en="Data">Dữ liệu</h3>
+        <ul class="tags"><li>SQL</li><li>Python</li><li>Tableau</li><li>Google Sheets</li><li data-vi="Báo cáo doanh số" data-en="Sales reporting">Báo cáo doanh số</li><li data-vi="Phân tích thị trường" data-en="Market analysis">Phân tích thị trường</li></ul>
+      </div>
+      <div class="tool rv pop" data-d="3">
+        <h3 data-vi="Nội dung và thiết kế" data-en="Content and design">Nội dung và thiết kế</h3>
+        <ul class="tags"><li data-vi="Ảnh sản phẩm" data-en="Listing imagery">Ảnh sản phẩm</li><li data-vi="Dựng video" data-en="Video editing">Dựng video</li><li data-vi="Kịch bản TikTok" data-en="TikTok scripts">Kịch bản TikTok</li><li>Brand guidelines</li><li data-vi="Xây cộng đồng" data-en="Community building">Xây cộng đồng</li></ul>
+      </div>
+      <div class="tool rv pop" data-d="4">
+        <h3 data-vi="Quản lý" data-en="Leadership">Quản lý</h3>
+        <ul class="tags"><li data-vi="Dẫn team 4–5 người" data-en="Team of 4–5">Dẫn team 4–5 người</li><li data-vi="Viết SOP" data-en="Writing SOPs">Viết SOP</li><li data-vi="Điều phối dự án" data-en="Project coordination">Điều phối dự án</li><li data-vi="Tổ chức sự kiện" data-en="Event management">Tổ chức sự kiện</li></ul>
+      </div>
+      <div class="tool tool--code rv pop" data-d="5">
+        <h3>Vibe code</h3>
+        <ul class="tags"><li>Shopee Open API</li><li>Google Apps Script</li><li>Looker Studio</li><li>HTML · CSS · JS</li><li>Claude</li><li>Gemini</li></ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ VIBE CODE LAB ============ -->
+<section class="sec sec--ink" id="lab" data-guide="lab">
+  <div class="wrap">
+    <div class="lab__head">
+      <div>
+        <p class="eyebrow rv" data-vi="Xưởng vibe code" data-en="The vibe-code lab">Xưởng vibe code</p>
+        <h2 class="h2 rv" data-d="1" data-vi="Việc lặp lại thì để code làm." data-en="Repetitive work? Let code do it.">Việc lặp lại thì để code làm.</h2>
+        <p class="lab__lead rv" data-d="2" data-vi="Mình không phải lập trình viên. Mình là người vận hành biết dùng AI để tự làm công cụ cho team, khỏi chờ ai làm hộ." data-en="I'm not a developer. I'm an operator who uses AI to build the team's tools myself, no waiting on anyone.">Mình không phải lập trình viên. Mình là người vận hành biết dùng AI để tự làm công cụ cho team, khỏi chờ ai làm hộ.</p>
+      </div>
+      <span class="lab__chibi rv pop" data-chibi data-cls="track" data-outfit="tee" data-prop="laptop" data-mood="grin" data-pose="--ra:-56deg;--la:20deg;"></span>
+    </div>
+
+    <div class="builds">
+      <article class="build rv pop">
+        <div class="build__bar" aria-hidden="true"><i></i><i></i><i></i><span>ladophar-shopee-report.gs</span></div>
+        <div class="build__body">
+          <p class="build__org">Ladophar</p>
+          <h3 data-vi="Báo cáo Shopee tự chạy mỗi ngày" data-en="A Shopee report that runs itself, daily">Báo cáo Shopee tự chạy mỗi ngày</h3>
+          <div class="build__term" aria-hidden="true">
+            <span data-vi="› kéo đơn từ Shopee Open API" data-en="› pull orders from Shopee Open API">› kéo đơn từ Shopee Open API</span>
+            <span class="ok" data-vi="✓ khoảng 500 đơn mỗi ngày" data-en="✓ about 500 orders a day">✓ khoảng 500 đơn mỗi ngày</span>
+            <span data-vi="› tính lãi lỗ, gom theo tỉnh" data-en="› compute P&amp;L, group by province">› tính lãi lỗ, gom theo tỉnh</span>
+            <span class="ok" data-vi="✓ đổ vào Looker Studio" data-en="✓ push to Looker Studio">✓ đổ vào Looker Studio</span>
+          </div>
+          <dl class="build__steps">
+            <div><dt data-vi="Trước" data-en="Before">Trước</dt><dd data-vi="Shopee mỗi ngày khoảng 500 đơn, muốn xem số là phải xuất file rồi gom tay." data-en="Around 500 Shopee orders a day; seeing the numbers meant exporting files and adding them up by hand.">Shopee mỗi ngày khoảng 500 đơn, muốn xem số là phải xuất file rồi gom tay.</dd></div>
+            <div><dt data-vi="Mình dựng" data-en="What I built">Mình dựng</dt><dd data-vi="Script Google Apps Script kéo dữ liệu thẳng từ Shopee Open API, đổ vào dashboard Looker Studio." data-en="A Google Apps Script that pulls data straight from the Shopee Open API into a Looker Studio dashboard.">Script Google Apps Script kéo dữ liệu thẳng từ Shopee Open API, đổ vào dashboard Looker Studio.</dd></div>
+            <div><dt data-vi="Giờ thì" data-en="Now">Giờ thì</dt><dd data-vi="Sếp mở ra là thấy doanh thu, đơn thành công và đơn hủy, sản phẩm bán chạy, theo tỉnh, kèm lãi lỗ ước tính." data-en="The boss opens it and sees revenue, completed and cancelled orders, best-sellers, a province breakdown and estimated profit.">Sếp mở ra là thấy doanh thu, đơn thành công và đơn hủy, sản phẩm bán chạy, theo tỉnh, kèm lãi lỗ ước tính.</dd></div>
+          </dl>
+          <p class="build__big"><b data-vi="Mỗi ngày" data-en="Daily">Mỗi ngày</b> <span data-vi="tự cập nhật, không gom tay" data-en="auto-refresh, no manual tallying">tự cập nhật, không gom tay</span></p>
+        </div>
+      </article>
+
+      <article class="build rv pop" data-d="1">
+        <div class="build__bar" aria-hidden="true"><i></i><i></i><i></i><span>global-connect-hub</span></div>
+        <div class="build__body">
+          <p class="build__org">Global Connect VN</p>
+          <h3 data-vi="Hệ thống SIM một cửa" data-en="A one-stop SIM system">Hệ thống SIM một cửa</h3>
+          <div class="build__term" aria-hidden="true">
+            <span data-vi="› đơn SIM mới trên sàn" data-en="› new SIM order on the marketplace">› đơn SIM mới trên sàn</span>
+            <span class="ok" data-vi="✓ SIM tự kích hoạt" data-en="✓ SIM activated automatically">✓ SIM tự kích hoạt</span>
+            <span data-vi="› cập nhật báo cáo lãi lỗ" data-en="› update the P&amp;L report">› cập nhật báo cáo lãi lỗ</span>
+            <span class="ok" data-vi="✓ khách tự tra dung lượng" data-en="✓ customers check their data balance">✓ khách tự tra dung lượng</span>
+          </div>
+          <dl class="build__steps">
+            <div><dt data-vi="Trước" data-en="Before">Trước</dt><dd data-vi="Đơn SIM đi qua Excel, Google Sheet, nhập mã tay rồi mới chuyển kỹ thuật kích hoạt. Dữ liệu nằm rải ở 5 web và file." data-en="SIM orders went through Excel, Google Sheets and hand-typed codes before tech could activate them. Data lived across 5 different sites and files.">Đơn SIM đi qua Excel, Google Sheet, nhập mã tay rồi mới chuyển kỹ thuật kích hoạt. Dữ liệu nằm rải ở 5 web và file.</dd></div>
+            <div><dt data-vi="Mình dựng" data-en="What I built">Mình dựng</dt><dd data-vi="Gộp tất cả thành một hệ thống: đơn trên sàn về là SIM tự kích hoạt, có báo cáo lãi lỗ và trang để khách tự tra dung lượng." data-en="Merged it all into one system: when a marketplace order lands, the SIM activates itself, with a P&amp;L report and a page where customers check their data balance.">Gộp tất cả thành một hệ thống: đơn trên sàn về là SIM tự kích hoạt, có báo cáo lãi lỗ và trang để khách tự tra dung lượng.</dd></div>
+            <div><dt data-vi="Giờ thì" data-en="Now">Giờ thì</dt><dd data-vi="Đơn, kích hoạt, lãi lỗ và tra cứu nằm chung một chỗ. Team bớt thao tác tay, khách bớt phải nhắn hỏi shop." data-en="Orders, activation, P&amp;L and lookups live in one place. Less manual work for the team, fewer &quot;how much data do I have left?&quot; messages.">Đơn, kích hoạt, lãi lỗ và tra cứu nằm chung một chỗ. Team bớt thao tác tay, khách bớt phải nhắn hỏi shop.</dd></div>
+          </dl>
+          <p class="build__big"><b>5 → 1</b> <span data-vi="web và file gộp thành một hệ thống" data-en="sites and files merged into one system">web và file gộp thành một hệ thống</span></p>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ JOURNEY ============ -->
+<section class="sec sec--yellow" id="work" data-guide="work">
+  <div class="wrap">
+    <p class="eyebrow rv" data-vi="Hành trình" data-en="The journey">Hành trình</p>
+    <h2 class="h2 rv" data-d="1" data-vi="Tua ngược 5 năm, từ Mạnh hiện tại về lại thực tập sinh." data-en="Rewind five years, from today's Manh back to the intern.">Tua ngược 5 năm, từ Mạnh hiện tại về lại thực tập sinh.</h2>
+  </div>
+
+  <div class="road" id="road" aria-hidden="true">
+    <div class="road__inner">
+      <span class="road__line"></span>
+      <span class="road__tick" style="--x:4%">2026</span>
+      <span class="road__tick" style="--x:22.400%">2025</span>
+      <span class="road__tick" style="--x:40.800%">2024</span>
+      <span class="road__tick" style="--x:59.200%">2023</span>
+      <span class="road__tick" style="--x:77.600%">2022</span>
+      <span class="road__tick" style="--x:96%">2021</span>
+      <span class="road__runner" id="runner" data-chibi data-outfit="tee" data-mood="grin" data-pose="--la:0deg;--ra:0deg;"></span>
+    </div>
+  </div>
+
+  <div class="wrap">
+    <ol class="tl">
+      <li class="job job--now rv">
+        <p class="job__when">08/2026 → <span data-vi="nay" data-en="now">nay</span></p>
+        <h3 data-vi="Trưởng phòng Thương mại điện tử" data-en="E-commerce Manager">Trưởng phòng Thương mại điện tử</h3>
+        <p class="job__org">Global Connect VN <span class="tag" data-vi="Hiện tại" data-en="Current">Hiện tại</span></p>
+        <ul>
+          <li data-vi="Phụ trách toàn bộ mảng ecom cho SIM du lịch trên Shopee, TikTok Shop và website công ty." data-en="Own the whole e-commerce function for travel SIMs across Shopee, TikTok Shop and the company website.">Phụ trách toàn bộ mảng ecom cho SIM du lịch trên Shopee, TikTok Shop và website công ty.</li>
+          <li data-vi="Doanh thu tăng trưởng 50%, tối ưu lợi nhuận và quy trình làm việc cho doanh nghiệp." data-en="Grew revenue 50%, improved margins and the company's working process.">Doanh thu tăng trưởng 50%, tối ưu lợi nhuận và quy trình làm việc cho doanh nghiệp.</li>
+          <li class="todo" data-vi="Quy mô: XX SKU · XX đơn mỗi tháng · GMV XX." data-en="Scale: XX SKUs · XX orders a month · XX GMV.">Quy mô: XX SKU · XX đơn mỗi tháng · GMV XX.</li>
+        </ul>
+      </li>
+
+      <li class="job job--now rv">
+        <p class="job__when">09/2024 → <span data-vi="nay" data-en="now">nay</span></p>
+        <h3 data-vi="Leader Thương mại điện tử" data-en="E-commerce Team Leader">Leader Thương mại điện tử</h3>
+        <p class="job__org"><span data-vi="Ladophar, CTCP Dược Lâm Đồng" data-en="Ladophar, Lam Dong Pharmaceutical JSC">Ladophar, CTCP Dược Lâm Đồng</span> <span class="tag" data-vi="Hiện tại" data-en="Current">Hiện tại</span></p>
+        <ul>
+          <li data-vi="Vào làm thực tập sinh 08/2024, một tháng sau lên leader." data-en="Joined as an intern in 08/2024, team leader a month later.">Vào làm thực tập sinh 08/2024, một tháng sau lên leader.</li>
+          <li data-vi="Đưa doanh thu kênh tăng gấp 20 lần." data-en="Grew channel revenue 20×.">Đưa doanh thu kênh tăng gấp 20 lần.</li>
+          <li data-vi="Vận hành sàn, chạy quảng cáo, lập kế hoạch tháng, làm livestream cùng KOC, TikTok và Shopee." data-en="Marketplace operations, advertising, monthly planning, livestreams with KOCs, TikTok and Shopee.">Vận hành sàn, chạy quảng cáo, lập kế hoạch tháng, làm livestream cùng KOC, TikTok và Shopee.</li>
+          <li data-vi="Viết quy trình vận hành và kịch bản chăm sóc khách cho cả team." data-en="Wrote the operating process and customer-service playbook for the team.">Viết quy trình vận hành và kịch bản chăm sóc khách cho cả team.</li>
+        </ul>
+      </li>
+
+      <li class="job rv">
+        <p class="job__when">07/2024 → 03/2025</p>
+        <h3 data-vi="Trợ lý giám đốc · TikTok Shop Partner" data-en="Executive Assistant · TikTok Shop Partner">Trợ lý giám đốc · TikTok Shop Partner</h3>
+        <p class="job__org" data-vi="Công ty TNHH Vui Hub" data-en="Vui Hub Co., Ltd.">Công ty TNHH Vui Hub</p>
+        <ul>
+          <li data-vi="Sắp xếp công việc, cuộc họp cho giám đốc; tạo shop, onboard và hỗ trợ các brand trên TikTok Shop." data-en="Ran the director's schedule and meetings; created shops, onboarded and supported brands on TikTok Shop.">Sắp xếp công việc, cuộc họp cho giám đốc; tạo shop, onboard và hỗ trợ các brand trên TikTok Shop.</li>
+        </ul>
+      </li>
+
+      <li class="job rv">
+        <p class="job__when">07/2024 → 10/2024</p>
+        <h3 data-vi="Thực tập sinh Marketing" data-en="Marketing Intern">Thực tập sinh Marketing</h3>
+        <p class="job__org" data-vi="Công ty TNHH House of Deera" data-en="House of Deera Co., Ltd.">Công ty TNHH House of Deera</p>
+        <ul>
+          <li data-vi="Đảm nhận chính event Creator Master Class cùng TikTok Shop; hỗ trợ dự án Deera Academy." data-en="Led the Creator Master Class event with TikTok Shop; supported the Deera Academy project.">Đảm nhận chính event Creator Master Class cùng TikTok Shop; hỗ trợ dự án Deera Academy.</li>
+        </ul>
+      </li>
+
+      <li class="job job--sm rv">
+        <p class="job__when">10/2022 → 03/2023</p>
+        <h3 data-vi="TikTok và Livestream" data-en="TikTok and Livestream">TikTok và Livestream</h3>
+        <p class="job__org" data-vi="Vigift, Công ty TNHH Dotravel" data-en="Vigift, Dotravel Co., Ltd.">Vigift, Công ty TNHH Dotravel</p>
+        <ul><li data-vi="Một video tạo trend 1.3 triệu lượt xem; lên kịch bản, quay, livestream, tìm KOC." data-en="One video set a trend at 1.3M views; scripting, filming, live selling, KOC sourcing.">Một video tạo trend 1.3 triệu lượt xem; lên kịch bản, quay, livestream, tìm KOC.</li></ul>
+      </li>
+
+      <li class="job job--sm rv">
+        <p class="job__when">06/2022 → 08/2022</p>
+        <h3 data-vi="Xây kênh TikTok bán hàng" data-en="TikTok sales channel">Xây kênh TikTok bán hàng</h3>
+        <p class="job__org" data-vi="Shanshe, Công ty TNHH Docommerce" data-en="Shanshe, Docommerce Co., Ltd.">Shanshe, Công ty TNHH Docommerce</p>
+        <ul><li data-vi="Lên kịch bản, hỗ trợ quay và chỉnh sửa nội dung, kiểm tra quảng cáo." data-en="Scripting, filming support, editing, ad checks.">Lên kịch bản, hỗ trợ quay và chỉnh sửa nội dung, kiểm tra quảng cáo.</li></ul>
+      </li>
+
+      <li class="job job--sm rv">
+        <p class="job__when">04/2021 → 12/2021</p>
+        <h3 data-vi="Marketing · Thực tập sinh Amazon Merch" data-en="Marketing · Amazon Merch Intern">Marketing · Thực tập sinh Amazon Merch</h3>
+        <p class="job__org" data-vi="Công ty TNHH Obox Group" data-en="Obox Group Co., Ltd.">Công ty TNHH Obox Group</p>
+        <ul><li data-vi="Thêm hơn 500 thành viên cho cộng đồng Obox Academy; thiết kế và đăng bán Print on Demand trên Amazon, Etsy." data-en="Added 500+ members to the Obox Academy community; designed and listed Print-on-Demand products on Amazon and Etsy.">Thêm hơn 500 thành viên cho cộng đồng Obox Academy; thiết kế và đăng bán Print on Demand trên Amazon, Etsy.</li></ul>
+      </li>
+    </ol>
+  </div>
+</section>
+
+<!-- ============ PROJECTS ============ -->
+<section class="sec sec--pink" id="proof" data-guide="proof">
+  <div class="wrap">
+    <p class="eyebrow rv" data-vi="Tự tay dựng" data-en="Built by hand">Tự tay dựng</p>
+    <h2 class="h2 rv" data-d="1" data-vi="Bốn dự án khi mình đi học." data-en="Four projects from my student days.">Bốn dự án khi mình đi học.</h2>
+    <div class="projects">
+      <article class="proj rv pop">
+        <p class="proj__date">08–12/2021</p><h3>Nhà Cá Cam</h3>
+        <p data-vi="Phụ trách chính mảng Shopee, xây từ số 0, kèm kênh truyền thông và thiết kế." data-en="Led the Shopee business from zero, plus the social channel and design.">Phụ trách chính mảng Shopee, xây từ số 0, kèm kênh truyền thông và thiết kế.</p>
+        <p class="proj__r"><b>14tr+</b> <span data-vi="doanh thu" data-en="revenue">doanh thu</span></p>
+      </article>
+      <article class="proj rv pop" data-d="1">
+        <p class="proj__date">09–12/2022</p><h3 data-vi="Yên, góc nhà bán trà" data-en="Yên, a little tea house">Yên, góc nhà bán trà</h3>
+        <p data-vi="Điều phối dự án và dựng toàn bộ video cho các kênh truyền thông." data-en="Coordinated the project and produced all the video for its channels.">Điều phối dự án và dựng toàn bộ video cho các kênh truyền thông.</p>
+        <p class="proj__r"><b>600k+</b> <span data-vi="lượt xem" data-en="views">lượt xem</span></p>
+      </article>
+      <article class="proj rv pop" data-d="2">
+        <p class="proj__date">05–06/2023</p><h3 data-vi="Nước mắm Nam Ô" data-en="Nam Ô Fish Sauce">Nước mắm Nam Ô</h3>
+        <p data-vi="Lên ý tưởng và thiết kế toàn bộ hình ảnh cho bộ brand guidelines." data-en="Concept and full visual design for the brand guidelines.">Lên ý tưởng và thiết kế toàn bộ hình ảnh cho bộ brand guidelines.</p>
+        <p class="proj__r"><b>Brand guidelines</b></p>
+      </article>
+      <article class="proj rv pop" data-d="3">
+        <p class="proj__date">02–05/2024</p><h3 data-vi="Thị trường giáo dục Đà Nẵng" data-en="Da Nang education market">Thị trường giáo dục Đà Nẵng</h3>
+        <p data-vi="Phân tích toàn cảnh thị trường bằng Python và Tableau, kèm báo cáo hoàn chỉnh." data-en="Full market analysis in Python and Tableau, with a written report.">Phân tích toàn cảnh thị trường bằng Python và Tableau, kèm báo cáo hoàn chỉnh.</p>
+        <p class="proj__r"><b>Python · Tableau</b></p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ ASK MANH ============ -->
+<section class="sec sec--green" id="ask" data-guide="ask">
+  <div class="wrap">
+    <p class="eyebrow rv" data-vi="Hỏi nhanh Mạnh" data-en="Ask Manh">Hỏi nhanh Mạnh</p>
+    <h2 class="h2 rv" data-d="1" data-vi="Bấm một câu, mình trả lời liền." data-en="Tap a question. I answer right away.">Bấm một câu, mình trả lời liền.</h2>
+
+    <div class="ask">
+      <div class="ask__stage rv pop">
+        <div class="ask__bubble" id="askBubble" aria-live="polite">
+          <p class="ask__q" id="askQ" hidden></p>
+          <p class="ask__a" id="askA" data-vi="Hỏi mình đi. Chọn một câu bên cạnh nhé." data-en="Go on, ask me. Pick a question.">Hỏi mình đi. Chọn một câu bên cạnh nhé.</p>
+          <span class="ask__dots" id="askDots" hidden aria-hidden="true"><i></i><i></i><i></i></span>
+        </div>
+        <span class="ask__chibi" id="askChibi" data-chibi data-cls="track" data-outfit="shirt" data-mood="smile" data-pose="--ra:-150deg;--la:16deg;"></span>
+      </div>
+
+      <div class="ask__menu rv" data-d="1">
+        <p class="ask__group" data-vi="Đời thường" data-en="Off the clock">Đời thường</p>
+        <div class="ask__chips">
+          <button type="button" class="chip" data-q="why" data-vi="Sao lại chọn ecom?" data-en="Why e-commerce?">Sao lại chọn ecom?</button>
+          <button type="button" class="chip" data-q="free" data-vi="Ngoài giờ làm gì?" data-en="What do you do after hours?">Ngoài giờ làm gì?</button>
+          <button type="button" class="chip" data-q="weak" data-vi="Điểm yếu là gì?" data-en="What's your weak spot?">Điểm yếu là gì?</button>
+          <button type="button" class="chip" data-q="food" data-vi="Món tủ là gì?" data-en="Go-to dish?">Món tủ là gì?</button>
+        </div>
+        <p class="ask__group" data-vi="Hợp tác" data-en="Working together">Hợp tác</p>
+        <div class="ask__chips">
+          <button type="button" class="chip" data-q="freelance" data-vi="Nhận freelance không?" data-en="Do you take freelance work?">Nhận freelance không?</button>
+          <button type="button" class="chip" data-q="reply" data-vi="Bao lâu thì trả lời?" data-en="How fast do you reply?">Bao lâu thì trả lời?</button>
+          <button type="button" class="chip" data-q="remote" data-vi="Làm remote được không?" data-en="Can you work remotely?">Làm remote được không?</button>
+        </div>
+        <button type="button" class="chip chip--dice" data-q="random" data-vi="🎲 Hỏi đại một câu" data-en="🎲 Surprise me">🎲 Hỏi đại một câu</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ MINI GAME ============ -->
+<section class="sec sec--blue" id="game" data-guide="game">
+  <div class="wrap">
+    <p class="eyebrow rv" data-vi="Mini game" data-en="Mini game">Mini game</p>
+    <h2 class="h2 rv" data-d="1" data-vi="Mạnh vượt ngàn chông gai sàn." data-en="Manh vs. a thousand marketplace hurdles.">Mạnh vượt ngàn chông gai sàn.</h2>
+    <p class="game__lead rv" data-d="2" data-vi="Nhảy qua đơn hủy, đánh giá 1 sao, lỗi sàn. Nhặt đơn để kéo GMV. Bạn trụ được bao lâu?" data-en="Jump over cancelled orders, 1-star reviews and platform errors. Grab orders to pump the GMV. How long can you last?">Nhảy qua đơn hủy, đánh giá 1 sao, lỗi sàn. Nhặt đơn để kéo GMV. Bạn trụ được bao lâu?</p>
+
+    <div class="game rv" data-d="3" id="gameStage" tabindex="0" role="group" aria-label="Mini game: Mạnh vượt ngàn chông gai sàn">
+      <canvas class="game__canvas" id="gameCanvas" aria-hidden="true"></canvas>
+      <div class="game__fx" id="gameFx" aria-hidden="true"></div>
+      <span class="game__runner" id="gameRunner" aria-hidden="true"></span>
+
+      <div class="game__hud" aria-hidden="true">
+        <p class="game__score"><span>GMV</span> <b id="gameScore">0đ</b></p>
+        <p class="game__hearts" id="gameHearts">♥♥♥</p>
+        <p class="game__power" id="gamePower" hidden></p>
+        <p class="game__best"><span data-vi="Kỷ lục" data-en="Best">Kỷ lục</span> <b id="gameBest">0đ</b></p>
+      </div>
+      <button type="button" class="game__sound" id="gameSound" aria-pressed="false" aria-label="Bật âm thanh">🔇</button>
+
+      <div class="game__screen" id="gameStart">
+        <p class="game__kicker" data-vi="Sẵn sàng chưa?" data-en="Ready?">Sẵn sàng chưa?</p>
+        <div class="game__legend">
+          <div>
+            <p class="game__lh" data-vi="Né" data-en="Dodge">Né</p>
+            <ul>
+              <li><i class="ico ico--cancel">✕</i><span data-vi="Đơn hủy" data-en="Cancelled order">Đơn hủy</span></li>
+              <li><i class="ico ico--star">1★</i><span data-vi="Đánh giá 1 sao" data-en="1-star review">Đánh giá 1 sao</span></li>
+              <li><i class="ico ico--err">!</i><span data-vi="Lỗi sàn, hết hàng, phí tăng" data-en="Errors, stock-outs, fee hikes">Lỗi sàn, hết hàng, phí tăng</span></li>
+              <li><i class="ico ico--bub">!!</i><span data-vi="Khiếu nại bay ngang: đừng nhảy vào" data-en="Flying complaints: don't jump into them">Khiếu nại bay ngang: đừng nhảy vào</span></li>
+            </ul>
+          </div>
+          <div>
+            <p class="game__lh" data-vi="Nhặt" data-en="Grab">Nhặt</p>
+            <ul>
+              <li><i class="ico ico--box">▣</i><span data-vi="Đơn hàng: cộng GMV" data-en="Orders: add GMV">Đơn hàng: cộng GMV</span></li>
+              <li><i class="ico ico--flash">⚡</i><span data-vi="Flash sale: GMV ×2" data-en="Flash sale: GMV ×2">Flash sale: GMV ×2</span></li>
+              <li><i class="ico ico--live">●</i><span data-vi="Livestream: hút đơn về" data-en="Livestream: pulls orders in">Livestream: hút đơn về</span></li>
+              <li><i class="ico ico--sop">✓</i><span data-vi="SOP: đỡ một cú" data-en="SOP: blocks one hit">SOP: đỡ một cú</span></li>
+            </ul>
+          </div>
+        </div>
+        <button type="button" class="btn btn--yellow game__play" id="gamePlay" data-vi="Chơi thôi ▶" data-en="Let's play ▶">Chơi thôi ▶</button>
+        <p class="game__keys" data-vi="Space, ↑ hoặc chạm để nhảy. Nhấn lần nữa trên không để nhảy đúp." data-en="Space, ↑ or tap to jump. Press again mid-air to double-jump.">Space, ↑ hoặc chạm để nhảy. Nhấn lần nữa trên không để nhảy đúp.</p>
+      </div>
+
+      <div class="game__screen game__screen--over" id="gameOver" hidden>
+        <p class="game__kicker" id="gameRecord" data-vi="Hết máu rồi!" data-en="Out of hearts!">Hết máu rồi!</p>
+        <p class="game__rank" id="gameRank"></p>
+        <p class="game__final"><span>GMV</span> <b id="gameFinal">0đ</b></p>
+        <p class="game__quip" id="gameQuip"></p>
+        <button type="button" class="btn btn--yellow game__play" id="gameAgain" data-vi="Chơi lại ↻" data-en="Play again ↻">Chơi lại ↻</button>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CREDENTIALS ============ -->
+<section class="sec sec--ink" id="creds" data-guide="creds">
+  <div class="wrap">
+    <p class="eyebrow rv" data-vi="Giấy tờ đàng hoàng" data-en="The paperwork">Giấy tờ đàng hoàng</p>
+    <h2 class="h2 rv" data-d="1" data-vi="Vui vậy thôi, bằng cấp vẫn đủ." data-en="Playful, yes. Qualified, also yes.">Vui vậy thôi, bằng cấp vẫn đủ.</h2>
+
+    <div class="certs">
+      <figure class="cert rv pop"><img src="img/cert-basic.webp" alt="Chứng chỉ HackerRank SQL Basic của Nguyễn Đức Mạnh" loading="lazy" decoding="async"><figcaption><b>SQL Basic</b> HackerRank · 08/2023</figcaption></figure>
+      <figure class="cert rv pop" data-d="1"><img src="img/cert-intermediate.webp" alt="Chứng chỉ HackerRank SQL Intermediate của Nguyễn Đức Mạnh" loading="lazy" decoding="async"><figcaption><b>SQL Intermediate</b> HackerRank · 08/2023</figcaption></figure>
+      <figure class="cert rv pop" data-d="2"><img src="img/cert-advanced.webp" alt="Chứng chỉ HackerRank SQL Advanced của Nguyễn Đức Mạnh" loading="lazy" decoding="async"><figcaption><b>SQL Advanced</b> HackerRank · 08/2023</figcaption></figure>
+    </div>
+
+    <div class="edu rv">
+      <figure class="edu__pic"><img src="img/grad-stage.webp" alt="Mạnh nhận bằng tốt nghiệp trên sân khấu Đại học Kinh tế Đà Nẵng" loading="lazy" decoding="async"></figure>
+      <div>
+        <h3 data-vi="Đại học Kinh tế Đà Nẵng" data-en="University of Economics, Da Nang">Đại học Kinh tế Đà Nẵng</h3>
+        <p class="edu__m" data-vi="Cử nhân Thương mại điện tử · 2020–2024 · GPA 3.3" data-en="BSc in E-commerce · 2020–2024 · GPA 3.3">Cử nhân Thương mại điện tử · 2020–2024 · GPA 3.3</p>
+        <p data-vi="Nhận giấy khen loại giỏi khi tốt nghiệp, khoa Thương mại điện tử." data-en="Graduated with a commendation for a Very Good degree, Faculty of E-commerce.">Nhận giấy khen loại giỏi khi tốt nghiệp, khoa Thương mại điện tử.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ CONTACT ============ -->
+<section class="sec sec--red contact" id="contact" data-guide="contact">
+  <div class="wrap">
+    <div class="contact__head">
+      <div>
+        <p class="eyebrow rv" data-vi="Liên hệ" data-en="Contact">Liên hệ</p>
+        <h2 class="h2 h2--xl rv" data-d="1" data-vi="Bạn đang cần gì?" data-en="What do you need?">Bạn đang cần gì?</h2>
+      </div>
+      <span class="contact__chibi rv" data-chibi data-cls="track wave" data-outfit="shirt" data-mood="grin" data-pose="--ra:-150deg;--la:16deg;"></span>
+    </div>
+
+    <div class="paths">
+      <a class="path rv pop" href="mailto:nguyenducmanh3014@gmail.com?subject=Full-time">
+        <span class="path__no">A</span>
+        <h3 data-vi="Tuyển Mạnh toàn thời gian" data-en="Hire Manh full-time">Tuyển Mạnh toàn thời gian</h3>
+        <p data-vi="Bạn đang tìm người dẫn mảng ecom. Gửi mô tả công việc, mình trả lời trong 24 giờ." data-en="You need someone to lead e-commerce. Send the role and I will reply within 24 hours.">Bạn đang tìm người dẫn mảng ecom. Gửi mô tả công việc, mình trả lời trong 24 giờ.</p>
+        <span class="path__go" data-vi="Gửi mô tả công việc →" data-en="Send the role →">Gửi mô tả công việc →</span>
+      </a>
+      <a class="path rv pop" data-d="1" href="mailto:nguyenducmanh3014@gmail.com?subject=Project">
+        <span class="path__no">B</span>
+        <h3 data-vi="Thuê Mạnh theo dự án" data-en="Book Manh for a project">Thuê Mạnh theo dự án</h3>
+        <p data-vi="Bạn cần dựng kênh mới hoặc cứu một kênh đang đuối. Kể mình nghe tình trạng và mục tiêu." data-en="You need a new channel built or a tired one rescued. Tell me where it stands and where it should go.">Bạn cần dựng kênh mới hoặc cứu một kênh đang đuối. Kể mình nghe tình trạng và mục tiêu.</p>
+        <span class="path__go" data-vi="Kể tình trạng kênh →" data-en="Describe the channel →">Kể tình trạng kênh →</span>
+      </a>
+    </div>
+
+    <div class="links rv" data-d="2">
+      <a class="btn btn--cream" href="mailto:nguyenducmanh3014@gmail.com">nguyenducmanh3014@gmail.com</a>
+      <a class="btn btn--cream" href="https://facebook.com/ducmanh.3001" target="_blank" rel="noopener noreferrer">facebook.com/ducmanh.3001</a>
+      <a class="btn btn--ink" href="cv/nguyen-duc-manh-cv.pdf" download data-vi="Tải CV (PDF)" data-en="Download CV (PDF)">Tải CV (PDF)</a>
+    </div>
+  </div>
+</section>
+
+</main>
+
+<footer class="footer">
+  <p>© 2026 Nguyễn Đức Mạnh · <span data-vi="Đà Nẵng, Việt Nam" data-en="Da Nang, Vietnam">Đà Nẵng, Việt Nam</span></p>
+  <p class="footer__egg" data-vi="Psst: thử gõ chữ “sale” trên bàn phím." data-en="Psst: try typing “sale” on your keyboard.">Psst: thử gõ chữ “sale” trên bàn phím.</p>
+</footer>
+
+<!-- ============ MINI GUIDE ============ -->
+<div class="guide" id="guide">
+  <p class="guide__bubble" id="guideBubble" aria-hidden="true"></p>
+  <button class="guide__btn" id="guideBtn" type="button" aria-label="Mạnh mini">
+    <span data-chibi data-cls="track bust" data-outfit="shirt"></span>
+  </button>
+</div>
+
+<script src="js/chibi.js"></script>
+<script src="js/site.js"></script>
+<script src="js/game.js"></script>
+</body>
+</html>
